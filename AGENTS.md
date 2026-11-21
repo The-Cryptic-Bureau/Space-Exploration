@@ -33,7 +33,7 @@ viewer from [backpack-kit](https://github.com/Escape-Backpack/backpack-kit).
 - Before a playtest run `python ../backpack-kit/kit.py ready --include-candidates`.
   It reports gaps without forcing unfinished ideas into decisions. Before release,
   run `ready --release` for the decided/built game.
-- Answers are 4-5 characters the cipher can encode, and every envelope code must be unique.
+- Answers are 3 or 4 digit numbers printed directly on the envelope (no symbol cipher), and every envelope code must be unique.
   `check` reports both. The board's **Print envelopes** page makes the labels and cipher card.
 
 ## The Studio (escapepack.ca/studio)

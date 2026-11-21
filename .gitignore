@@ -2,3 +2,9 @@ site/
 __pycache__/
 .backpack-kit/
 .studio.json
+
+# Build output and scratch (regenerated, not design data)
+output/
+tmp/
+result.json
+*.zip

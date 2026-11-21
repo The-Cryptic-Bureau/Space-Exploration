@@ -3,8 +3,20 @@
   "beatLabel": "Era",
   "staleDays": 30,
   "cipher": {
-    "preset": "planets",
-    "length": [4, 5],
+    "name": "Envelope numbers",
+    "symbols": {
+      "0": "0",
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9"
+    },
+    "length": [3, 4],
     "decoys": 2
   },
   "studio": {
