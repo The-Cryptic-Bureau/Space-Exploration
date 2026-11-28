@@ -55,3 +55,7 @@ The kit is expected next to this repo, at `../backpack-kit`. If it's missing
   public hint page https://space-design.escapepack.ca/hints/ (QR link: https://escapepack.ca/help/space/).
   Until then: https://escape-backpack.github.io/Space-Exploration/
 - Local: `python ../backpack-kit/kit.py serve`, then open http://localhost:8000/site/
+
+## Stale Files
+
+When you replace, supersede or stop using a file, add a row to `STALE.md` (repo root) in the same session instead of deleting it. Log throwaway files (previews, exports, test output) too, as `temp`. The designer reviews `STALE.md` at the end of the project and archives or deletes in one pass. Never delete a file that is not in the log without asking.

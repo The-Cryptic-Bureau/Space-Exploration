@@ -1,5 +1,37 @@
 # Handoff
 
+## 2026-11-21: frame cutting sheet spread apart (Claude)
+- Designer: frames were in their fitted positions (0.5 mm apart), hard to cut. New AS-081 (supersedes AS-024): same frames, only moved, none rotated or resized, spread on one Letter page. Gaps 37 / 66 / 87 mm, all at least 0.5 in from the page edge. Test prints stay on Letter, cut at home (PR-010). Refs in PP-008, PP-011, PP-012, PZ-002, PR-010, AS-078/079/080 updated; the fitted positions remain on the designer key AS-079 and the GIF.
+- Files: source/build_frames_cutting_sheet_v2.py, assets/space-puzzle-01-frame-cutting-sheet-spread.pdf (+ -preview.png), print/Print_Space_ConstellationFrames.docx rebuilt, assets/space-puzzle-01-designer-preparation-key-flyer.pdf refreshed (one line of wording).
+- Checks: kit check OK (137 records), pushed to Studio. New PDF/PNG not in Studio file storage (upload from the Studio). Not printed or cut; no Word check. No Git commit/push.
+
+## 2026-11-21: PZ-002 star chart rebuilt as a 5.5 x 8.5 flyer (Claude)
+- Designer approved resizing the chart to the PR-010 flyer size. New AS-078 (chart PDF, supersedes AS-021), AS-079 (designer key, supersedes AS-023), AS-080 (solution GIF, supersedes AS-077). PP-011, PP-012, PZ-002 and PR-010 text updated to point to them.
+- Frames (AS-024) unchanged. They measure 4.51 x 7.79 in together, so the chart is a 396 x 612 pt window around them with no shrinking. 266 old stars kept, 15 added above/below the old square, none dropped. Counts still 6 / 9 / 8; unique-placement audit (3 pt, named main star) finds zero alternative fits.
+- Files: source/build_flyer_chart_v1.py, source/build_constellation_solution_gif_v2.py, assets/space-puzzle-01-star-chart-flyer-5.5x8.5.pdf (+ -preview.png), assets/space-puzzle-01-designer-preparation-key-flyer.pdf, assets/constellation-solution-v2.gif, print/Print_Space_StarChart_Flyer_5.5x8.5.docx (replaces the 8x8 docx). Audit: output/pdf/constellation-flyer-v1/geometry-audit-flyer-v1.json.
+- Checks: kit check OK (136 records), pushed to Studio. The new PDF/PNG/GIF files themselves are NOT in Studio file storage (kit has no upload); upload them from the Studio. Not opened in Word, not printed, no physical test. test_status stays untested. No Git commit/push.
+
+## 2026-11-21: standard print sizes recorded (Claude)
+- New PR-010 (decided): flyer 5.5 x 8.5, postcard 4 x 6, bookmark 2 x 6, business card 3.5 x 2, for a potentially commercial game. Kit check OK (133 records), pushed to Studio. No Git commit/push.
+- Finding, not yet a decision: the three PZ-002 frames' union is 4.51 x 7.79 in at current scale, so the star chart can become a 5.5 x 8.5 flyer without shrinking the frames. Needs more background stars (about 0.5 in taller), a rebuilt chart PDF, and a rerun of the unique-placement check. Waiting for the designer's go-ahead.
+
+## 2026-11-21: PZ-002 player print files as .docx (Claude)
+- Designer wants the Space print files as Word, with the same print structure as the Raven Inheritance files in C:\EscapeBackpack\Norse-Expedition\Print. Built print/Print_Space_StarChart_8x8.docx (AS-021), Print_Space_ConstellationFrames.docx (AS-024), Print_Space_ObservationNote_4x6.docx (AS-028 v6, with Bob).
+- Structure copied from the Norse files: Letter portrait, one page-anchored 300 dpi picture per page at exact size, margins 0 for full-page art or 0.25 in with centred art and a dashed grey trim outline for the chart and note. Print at 100%.
+- Script: source/build_print_docx_v1.py (reads the PDFs in assets/). print/ is a local print master folder, not synced by the Studio. No records created for the .docx files.
+- Checked: page size, picture extents (8 in, Letter, 4 x 6 in) and offsets match the Norse files; files reopen in python-docx. Not opened in Word (not installed here), not printed. No Git commit/push.
+- Not converted: designer key AS-023 (designer only). Regenerate with the script if the PDFs change.
+
+## 2026-11-20: PZ-002 solution GIF (Claude)
+- New AS-077: designer-only solution GIF for PZ-002. Frames slide on in night order (Lyra, Cygnus, Aquila), stars counted one by one, ends on envelope 698. Built from the real chart PDF and geometry-audit-v2.json; script asserts counts 6/9/8.
+- Files: source/build_constellation_solution_gif_v1.py, assets/constellation-solution-v1.gif, output/gif/constellation-solution-v1/, record AS-077.
+- Checks: kit check OK (132 records). Studio push added AS-077 record. The GIF file itself is NOT uploaded to Studio file storage (kit has no upload command); upload it in the Studio. No Git commit/push.
+
+## 2026-11-20: PZ-002 record cleaned up (Claude)
+- Designer asked to remove the cluttered revision history from PZ-002. Body now holds only: Puzzle, Solution (698), Physical test checklist, Related (PZ-004), empty Hints. Front matter unchanged. Old history remains in git history.
+- Checks: kit check OK (131 records). Studio push updated PZ-002. No Git commit/push.
+- Open for PZ-002: hints not written; Inuit theme dropped (file name and ST-001 "First Nations sky lore" still reference it); links still include superseded AS-002; physical playtest pending.
+
 ## 2026-11-20: switch to numbered envelopes finished (Claude)
 - Status: designer chose envelopes numbered with each puzzle's 3-4 digit answer, no cipher or symbols. backpack.json cipher is now "Envelope numbers" (digits 0-9 map to themselves, lengths 3-4, 2 decoys). AGENTS.md answer rule updated. PZ-002 answer 698 (Lyra 6, Cygnus 9, Aquila 8 in Q-009 night order), still untested, publish_hints no. PR-008 tooling follow-through done. Q-008 answered. Q-006 and PP-009 parked (box of envelopes, no backpack). PR-003 retitled "Aim for 10 to 15 puzzles" (file name unchanged).
 - Files: backpack.json, AGENTS.md, records PZ-002, PR-008, Q-008, Q-006, PP-009, PR-003, HANDOFF.md.

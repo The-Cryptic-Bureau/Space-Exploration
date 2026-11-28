@@ -1,0 +1,307 @@
+{
+  "source": "https://raw.githubusercontent.com/astronexus/HYG-Database/main/hyg/CURRENT/hygdata_v41.csv",
+  "license": "CC BY-SA 4.0",
+  "projection": "Gnomonic; centre RA 19.6h, declination +27 deg; east left",
+  "groups": {
+    "Lyra": {
+      "colour": "#16836C",
+      "nodes": {
+        "alpha": 91262,
+        "epsilon": 91926,
+        "zeta": 91971,
+        "delta": 92791,
+        "gamma": 93194,
+        "beta": 92420
+      },
+      "edges": [
+        [
+          "alpha",
+          "epsilon"
+        ],
+        [
+          "epsilon",
+          "zeta"
+        ],
+        [
+          "zeta",
+          "alpha"
+        ],
+        [
+          "zeta",
+          "delta"
+        ],
+        [
+          "delta",
+          "gamma"
+        ],
+        [
+          "gamma",
+          "beta"
+        ],
+        [
+          "beta",
+          "zeta"
+        ]
+      ]
+    },
+    "Cygnus": {
+      "colour": "#2965B5",
+      "nodes": {
+        "alpha": 102098,
+        "gamma": 100453,
+        "eta": 98110,
+        "beta": 95947,
+        "delta": 97165,
+        "iota": 95853,
+        "kappa": 94779,
+        "epsilon": 102488,
+        "zeta": 104732
+      },
+      "edges": [
+        [
+          "alpha",
+          "gamma"
+        ],
+        [
+          "gamma",
+          "eta"
+        ],
+        [
+          "eta",
+          "beta"
+        ],
+        [
+          "kappa",
+          "iota"
+        ],
+        [
+          "iota",
+          "delta"
+        ],
+        [
+          "delta",
+          "gamma"
+        ],
+        [
+          "gamma",
+          "epsilon"
+        ],
+        [
+          "epsilon",
+          "zeta"
+        ]
+      ]
+    },
+    "Aquila": {
+      "colour": "#CE5340",
+      "nodes": {
+        "alpha": 97649,
+        "beta": 98036,
+        "gamma": 97278,
+        "delta": 95501,
+        "lambda": 93805,
+        "zeta": 93747,
+        "epsilon": 93244,
+        "theta": 99473
+      },
+      "edges": [
+        [
+          "gamma",
+          "alpha"
+        ],
+        [
+          "alpha",
+          "beta"
+        ],
+        [
+          "alpha",
+          "delta"
+        ],
+        [
+          "delta",
+          "zeta"
+        ],
+        [
+          "zeta",
+          "epsilon"
+        ],
+        [
+          "delta",
+          "lambda"
+        ],
+        [
+          "lambda",
+          "theta"
+        ],
+        [
+          "theta",
+          "delta"
+        ]
+      ]
+    }
+  },
+  "selected_stars": {
+    "91262": {
+      "hip": 91262,
+      "name": "Vega",
+      "ra": 18.61564,
+      "dec": 38.783692,
+      "mag": 0.03
+    },
+    "91926": {
+      "hip": 91926,
+      "name": "",
+      "ra": 18.739661,
+      "dec": 39.612721,
+      "mag": 4.59
+    },
+    "91971": {
+      "hip": 91971,
+      "name": "",
+      "ra": 18.746209,
+      "dec": 37.605115,
+      "mag": 4.34
+    },
+    "92420": {
+      "hip": 92420,
+      "name": "Sheliak",
+      "ra": 18.834665,
+      "dec": 33.362667,
+      "mag": 3.52
+    },
+    "92791": {
+      "hip": 92791,
+      "name": "",
+      "ra": 18.908412,
+      "dec": 36.898613,
+      "mag": 4.22
+    },
+    "93194": {
+      "hip": 93194,
+      "name": "Sulafat",
+      "ra": 18.982395,
+      "dec": 32.689557,
+      "mag": 3.25
+    },
+    "93244": {
+      "hip": 93244,
+      "name": "",
+      "ra": 18.993711,
+      "dec": 15.068298,
+      "mag": 4.02
+    },
+    "93747": {
+      "hip": 93747,
+      "name": "Okab",
+      "ra": 19.090169,
+      "dec": 13.863478,
+      "mag": 2.99
+    },
+    "93805": {
+      "hip": 93805,
+      "name": "",
+      "ra": 19.10415,
+      "dec": -4.882554,
+      "mag": 3.43
+    },
+    "94779": {
+      "hip": 94779,
+      "name": "",
+      "ra": 19.28504,
+      "dec": 53.368459,
+      "mag": 3.8
+    },
+    "95501": {
+      "hip": 95501,
+      "name": "",
+      "ra": 19.424972,
+      "dec": 3.114775,
+      "mag": 3.36
+    },
+    "95853": {
+      "hip": 95853,
+      "name": "",
+      "ra": 19.495098,
+      "dec": 51.729779,
+      "mag": 3.76
+    },
+    "95947": {
+      "hip": 95947,
+      "name": "Albireo",
+      "ra": 19.512023,
+      "dec": 27.959681,
+      "mag": 3.05
+    },
+    "97165": {
+      "hip": 97165,
+      "name": "Fawaris",
+      "ra": 19.749574,
+      "dec": 45.13081,
+      "mag": 2.86
+    },
+    "97278": {
+      "hip": 97278,
+      "name": "Tarazed",
+      "ra": 19.770994,
+      "dec": 10.613261,
+      "mag": 2.72
+    },
+    "97649": {
+      "hip": 97649,
+      "name": "Altair",
+      "ra": 19.846388,
+      "dec": 8.868322,
+      "mag": 0.76
+    },
+    "98036": {
+      "hip": 98036,
+      "name": "Alshain",
+      "ra": 19.921887,
+      "dec": 6.406763,
+      "mag": 3.71
+    },
+    "98110": {
+      "hip": 98110,
+      "name": "",
+      "ra": 19.938438,
+      "dec": 35.083424,
+      "mag": 3.89
+    },
+    "99473": {
+      "hip": 99473,
+      "name": "",
+      "ra": 20.188413,
+      "dec": -0.821461,
+      "mag": 3.24
+    },
+    "100453": {
+      "hip": 100453,
+      "name": "Sadr",
+      "ra": 20.370473,
+      "dec": 40.256679,
+      "mag": 2.23
+    },
+    "102098": {
+      "hip": 102098,
+      "name": "Deneb",
+      "ra": 20.690532,
+      "dec": 45.280338,
+      "mag": 1.25
+    },
+    "102488": {
+      "hip": 102488,
+      "name": "Aljanah",
+      "ra": 20.770178,
+      "dec": 33.970256,
+      "mag": 2.48
+    },
+    "104732": {
+      "hip": 104732,
+      "name": "",
+      "ra": 21.215607,
+      "dec": 30.226916,
+      "mag": 3.21
+    }
+  },
+  "note": "One plotted node represents epsilon Lyrae, zeta Lyrae and other close multiple-star systems. Counts are the chosen outline, not total constellation membership."
+}

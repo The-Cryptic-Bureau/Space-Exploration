@@ -1,0 +1,15 @@
+Edit the attached handwritten notebook body. Replace ALL prose with the EXACT text below and retain the TWO EXISTING pencil drawings: the same telescope and tripod, and the same single frame-corner alignment sketch. You may reposition or reduce these two drawings to fit the longer text; preserve their visual identity and fine pencil line style. Do not add new diagrams. Preserve the selected tidy Engineer's notebook hand-printing style, open upright mixed-case individual letters, fine dark navy pen, not cursive. Pure white background with no texture/shadows/perspective. Portrait 4:5 composition, same flat printable scanned-note treatment as reference, no heading or form fields (added separately in PDF). Keep a small white margin. Text will print 3.5 inches wide: use economical spacing and consistent readable lettering, no oversized paragraphs. All text is necessary; do not truncate or omit sentences. Place the prose in clear reading order; the three night paragraphs must follow first, second, last in that order. The drawings should support the note in small margin spaces without splitting up the three observations. Do not draw entire constellations or extra star dots. No signature, no additional labels, no answers or numeric dates.
+EXACT replacement text:
+I've made these observations over a few nights, trying to find some old constellations. I wish you could see this sky with me.
+
+For each constellation, I've made a handy guide to help me find it later. You just need to find its main star, then line up the marked corners with the stars.
+
+That should help you find all the stars in each constellation.
+
+The first night, I was able to see Lyra. You just have to find Vega.
+
+The second night, I saw Cygnus with the help of Deneb.
+
+The last night, I found Aquila, all thanks to Altair.
+
+Take your time. There's a lot to notice when you look up.

@@ -1,0 +1,17 @@
+Create a printable handwritten notebook insert for a space adventure escape game. Reference image is STYLE REFERENCE ONLY: match the handwriting and drawing style in its CENTRE column "2 ENGINEER'S NOTEBOOK", not the other columns. This is new artwork, do not reproduce the comparison sheet.
+Output a flat straight-on portrait white-paper artwork, aspect ratio 4:5, high resolution. Absolutely pure white background, no paper texture, shadows, props, hands, frames, coffee stains, torn edges or photographic perspective. A cropped scan of the WRITTEN BODY ONLY, with a small clean white margin; no printed heading or Date/Time/Location fields, these will be added separately.
+Writing: tidy, warm, natural mixed-case hand PRINTING, open letterforms, upright with slight natural rightward lean, fine dark navy pen, subtle baseline variation. Match the reference centre handwriting. NOT cursive, not italic calligraphy, no connecting letter strokes. Very readable when printed 3.5 inches wide by about 4.3 inches tall. Text must be the following exactly, in this reading order, with thoughtful short line breaks:
+"I've made these observations over a few different nights, trying to find some old constellations. I wish you could see this sky with me.
+
+I've left you my chart and the little frames I made. These stars helped me get my bearings:
+
+Lyra - Vega
+Cygnus - Deneb
+Aquila - Altair
+
+Start with the main star, then turn each frame until all four marked corners meet a star. Count every star inside the window.
+
+Take your time. There's a lot to notice when you look up.
+
+Uncle"
+Layout like a personal observation notebook rather than a typeset instruction card. Keep the three reference pairings together and legible. Integrate TWO modest delicate pencil technical sketches into the remaining small margins/white space: (1) a tiny side-view field telescope on tripod; (2) a close-up of JUST ONE rounded cutout-window corner in an opaque paper frame, a small arrow on retained frame pointing inward towards a SINGLE star inside the opening, showing alignment. This corner detail is an illustrative alignment diagram, NOT a full constellation, NO other stars in this sketch. Sketch strokes are thin neutral graphite approximately one-fifth of the pen-writing stroke width. No numbered steps, no extra text, no decorative stars, no full star patterns, no counts, no constellation diagrams. Prioritize beautiful clear hand printing and exact readable words over sketches. No puzzle answer digits or observation dates.
